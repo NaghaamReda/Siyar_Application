@@ -1,0 +1,3098 @@
+[
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — قصة الغار والهجرة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "قصة الغار والهجرة.",
+    "refId": "ref-01",
+    "storyId": "abu-bakr",
+    "legacyStoryId": "abu-bakr"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث الغار وبدء الوحي.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث الغار وبدء الوحي.",
+    "refId": "ref-07",
+    "storyId": "abu-bakr",
+    "legacyStoryId": "abu-bakr"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — عهد الردة وجمع المصحف.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "عهد الردة وجمع المصحف.",
+    "refId": "ref-03",
+    "storyId": "abu-bakr",
+    "legacyStoryId": "abu-bakr"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي — ترجمته الكاملة.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي",
+    "context": "ترجمته الكاملة.",
+    "refId": "ref-02",
+    "storyId": "abu-bakr",
+    "legacyStoryId": "abu-bakr"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد — ترجمته التفصيلية.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد",
+    "context": "ترجمته التفصيلية.",
+    "refId": "ref-04",
+    "storyId": "omar",
+    "legacyStoryId": "omar"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — سيرة عمر وخلافته.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "سيرة عمر وخلافته.",
+    "refId": "ref-03",
+    "storyId": "omar",
+    "legacyStoryId": "omar"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "omar",
+    "legacyStoryId": "omar"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — مناقب عمر.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "مناقب عمر.",
+    "refId": "ref-07",
+    "storyId": "omar",
+    "legacyStoryId": "omar"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — خلافته وفتنه ووفاته.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "خلافته وفتنه ووفاته.",
+    "refId": "ref-03",
+    "storyId": "othman",
+    "legacyStoryId": "othman"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "othman",
+    "legacyStoryId": "othman"
+  },
+  {
+    "rawText": "صحيح مسلم — مناقبه وقوله «عاهدني وأنا صابر».",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "مناقبه وقوله «عاهدني وأنا صابر».",
+    "refId": "ref-08",
+    "storyId": "othman",
+    "legacyStoryId": "othman"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "othman",
+    "legacyStoryId": "othman"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "ali",
+    "legacyStoryId": "ali"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "ali",
+    "legacyStoryId": "ali"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث تبوك ومناقبه.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث تبوك ومناقبه.",
+    "refId": "ref-07",
+    "storyId": "ali",
+    "legacyStoryId": "ali"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "ali",
+    "legacyStoryId": "ali"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — عذابه والأذان.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "عذابه والأذان.",
+    "refId": "ref-01",
+    "storyId": "bilal",
+    "legacyStoryId": "bilal"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "bilal",
+    "legacyStoryId": "bilal"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "bilal",
+    "legacyStoryId": "bilal"
+  },
+  {
+    "rawText": "سنن أبي داود — باب الأذان.",
+    "workTitle": "سنن أبي داود",
+    "author": null,
+    "context": "باب الأذان.",
+    "refId": null,
+    "storyId": "bilal",
+    "legacyStoryId": "bilal"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "khaled",
+    "legacyStoryId": "khaled"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "khaled",
+    "legacyStoryId": "khaled"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "khaled",
+    "legacyStoryId": "khaled"
+  },
+  {
+    "rawText": "مسند الإمام أحمد — لقبه بسيف الله.",
+    "workTitle": "مسند الإمام أحمد",
+    "author": null,
+    "context": "لقبه بسيف الله.",
+    "refId": "ref-10",
+    "storyId": "khaled",
+    "legacyStoryId": "khaled"
+  },
+  {
+    "rawText": "صحيح البخاري — مناقبه وحديث «ارم يا سعد».",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "مناقبه وحديث «ارم يا سعد».",
+    "refId": "ref-07",
+    "storyId": "saad",
+    "legacyStoryId": "saad"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "saad",
+    "legacyStoryId": "saad"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "saad",
+    "legacyStoryId": "saad"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "saad",
+    "legacyStoryId": "saad"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — مناقبها وحادثة الإفك.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "مناقبها وحادثة الإفك.",
+    "refId": "ref-07",
+    "storyId": "aisha",
+    "legacyStoryId": "aisha"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "aisha",
+    "legacyStoryId": "aisha"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "aisha",
+    "legacyStoryId": "aisha"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "aisha",
+    "legacyStoryId": "aisha"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث بدء الوحي وكلام خديجة.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث بدء الوحي وكلام خديجة.",
+    "refId": "ref-07",
+    "storyId": "khadija",
+    "legacyStoryId": "khadija"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام.",
+    "context": null,
+    "refId": "ref-01",
+    "storyId": "khadija",
+    "legacyStoryId": "khadija"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "khadija",
+    "legacyStoryId": "khadija"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "khadija",
+    "legacyStoryId": "khadija"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث أمين هذه الأمة.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث أمين هذه الأمة.",
+    "refId": "ref-07",
+    "storyId": "abu-obayda",
+    "legacyStoryId": "abu-obayda"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — موقف أُحد.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "موقف أُحد.",
+    "refId": "ref-01",
+    "storyId": "abu-obayda",
+    "legacyStoryId": "abu-obayda"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "abu-obayda",
+    "legacyStoryId": "abu-obayda"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "abu-obayda",
+    "legacyStoryId": "abu-obayda"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث العشرة المبشرين.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث العشرة المبشرين.",
+    "refId": "ref-07",
+    "storyId": "talha",
+    "legacyStoryId": "talha"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — يوم أُحد.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "يوم أُحد.",
+    "refId": "ref-01",
+    "storyId": "talha",
+    "legacyStoryId": "talha"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "talha",
+    "legacyStoryId": "talha"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "talha",
+    "legacyStoryId": "talha"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث الحواري والخندق.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث الحواري والخندق.",
+    "refId": "ref-07",
+    "storyId": "zubair",
+    "legacyStoryId": "zubair"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي — عذابه في الصغر.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي",
+    "context": "عذابه في الصغر.",
+    "refId": "ref-02",
+    "storyId": "zubair",
+    "legacyStoryId": "zubair"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "zubair",
+    "legacyStoryId": "zubair"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "zubair",
+    "legacyStoryId": "zubair"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث المؤاخاة وقصة السوق.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث المؤاخاة وقصة السوق.",
+    "refId": "ref-07",
+    "storyId": "abdulrahman",
+    "legacyStoryId": "abdulrahman"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث العشرة المبشرين.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث العشرة المبشرين.",
+    "refId": "ref-07",
+    "storyId": "abdulrahman",
+    "legacyStoryId": "abdulrahman"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "abdulrahman",
+    "legacyStoryId": "abdulrahman"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "abdulrahman",
+    "legacyStoryId": "abdulrahman"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — قصة النجاشي ومؤتة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "قصة النجاشي ومؤتة.",
+    "refId": "ref-01",
+    "storyId": "jafar",
+    "legacyStoryId": "jafar"
+  },
+  {
+    "rawText": "مسند الإمام أحمد وجامع الترمذي — حديث الجناحين.",
+    "workTitle": "مسند الإمام أحمد وجامع الترمذي",
+    "author": null,
+    "context": "حديث الجناحين.",
+    "refId": "ref-09",
+    "storyId": "jafar",
+    "legacyStoryId": "jafar"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "jafar",
+    "legacyStoryId": "jafar"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "jafar",
+    "legacyStoryId": "jafar"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث كفنه يوم أُحد.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث كفنه يوم أُحد.",
+    "refId": "ref-07",
+    "storyId": "musab",
+    "legacyStoryId": "musab"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — سفيره إلى المدينة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "سفيره إلى المدينة.",
+    "refId": "ref-01",
+    "storyId": "musab",
+    "legacyStoryId": "musab"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "musab",
+    "legacyStoryId": "musab"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "musab",
+    "legacyStoryId": "musab"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث «ويح عمارًا» وبناء المسجد.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث «ويح عمارًا» وبناء المسجد.",
+    "refId": "ref-07",
+    "storyId": "ammar",
+    "legacyStoryId": "ammar"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — عذاب آل ياسر.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "عذاب آل ياسر.",
+    "refId": "ref-01",
+    "storyId": "ammar",
+    "legacyStoryId": "ammar"
+  },
+  {
+    "rawText": "سنن ابن ماجه ومسند أحمد — حديث «صبرًا آل ياسر».",
+    "workTitle": "سنن ابن ماجه ومسند أحمد",
+    "author": null,
+    "context": "حديث «صبرًا آل ياسر».",
+    "refId": "ref-10",
+    "storyId": "ammar",
+    "legacyStoryId": "ammar"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "ammar",
+    "legacyStoryId": "ammar"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — قصة اختياره لرسول الله ﷺ.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "قصة اختياره لرسول الله ﷺ.",
+    "refId": "ref-01",
+    "storyId": "zaid",
+    "legacyStoryId": "zaid"
+  },
+  {
+    "rawText": "سورة الأحزاب، الآيتان ٥ و٣٧.",
+    "workTitle": "سورة الأحزاب، الآيتان ٥ و٣٧.",
+    "author": null,
+    "context": null,
+    "refId": null,
+    "storyId": "zaid",
+    "legacyStoryId": "zaid"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "zaid",
+    "legacyStoryId": "zaid"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "zaid",
+    "legacyStoryId": "zaid"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — قصة آل ياسر.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "قصة آل ياسر.",
+    "refId": "ref-01",
+    "storyId": "sumayya",
+    "legacyStoryId": "sumayya"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "sumayya",
+    "legacyStoryId": "sumayya"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "sumayya",
+    "legacyStoryId": "sumayya"
+  },
+  {
+    "rawText": "سنن ابن ماجه — حديث «صبرًا آل ياسر».",
+    "workTitle": "سنن ابن ماجه",
+    "author": null,
+    "context": "حديث «صبرًا آل ياسر».",
+    "refId": null,
+    "storyId": "sumayya",
+    "legacyStoryId": "sumayya"
+  },
+  {
+    "rawText": "صحيح مسلم — حديث الدعاء عند المصيبة.",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "حديث الدعاء عند المصيبة.",
+    "refId": "ref-08",
+    "storyId": "umm-salama",
+    "legacyStoryId": "umm-salama"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث الحديبية ونصيحة أم سلمة.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث الحديبية ونصيحة أم سلمة.",
+    "refId": "ref-07",
+    "storyId": "umm-salama",
+    "legacyStoryId": "umm-salama"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "umm-salama",
+    "legacyStoryId": "umm-salama"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "umm-salama",
+    "legacyStoryId": "umm-salama"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — يوم أُحد والعقبة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "يوم أُحد والعقبة.",
+    "refId": "ref-01",
+    "storyId": "nusayba",
+    "legacyStoryId": "nusayba"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "nusayba",
+    "legacyStoryId": "nusayba"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "nusayba",
+    "legacyStoryId": "nusayba"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "nusayba",
+    "legacyStoryId": "nusayba"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — إسلامه واستشهاده.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "إسلامه واستشهاده.",
+    "refId": "ref-01",
+    "storyId": "hamza",
+    "legacyStoryId": "hamza"
+  },
+  {
+    "rawText": "مسند الإمام أحمد وجامع الترمذي — حديث سيد الشهداء.",
+    "workTitle": "مسند الإمام أحمد وجامع الترمذي",
+    "author": null,
+    "context": "حديث سيد الشهداء.",
+    "refId": "ref-09",
+    "storyId": "hamza",
+    "legacyStoryId": "hamza"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "hamza",
+    "legacyStoryId": "hamza"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — أسره بدر وفتح مكة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "أسره بدر وفتح مكة.",
+    "refId": "ref-01",
+    "storyId": "abbas",
+    "legacyStoryId": "abbas"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "abbas",
+    "legacyStoryId": "abbas"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "abbas",
+    "legacyStoryId": "abbas"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — دعاء النبي ﷺ له ومنهجه في الحديث.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "دعاء النبي ﷺ له ومنهجه في الحديث.",
+    "refId": "ref-07",
+    "storyId": "ibn-abbas",
+    "legacyStoryId": "ibn-abbas"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "ibn-abbas",
+    "legacyStoryId": "ibn-abbas"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "ibn-abbas",
+    "legacyStoryId": "ibn-abbas"
+  },
+  {
+    "rawText": "صحيح مسلم — منهجه في الحديث.",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "منهجه في الحديث.",
+    "refId": "ref-08",
+    "storyId": "ibn-omar",
+    "legacyStoryId": "ibn-omar"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "ibn-omar",
+    "legacyStoryId": "ibn-omar"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "ibn-omar",
+    "legacyStoryId": "ibn-omar"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث الصيام والقيام.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث الصيام والقيام.",
+    "refId": "ref-07",
+    "storyId": "ibn-amr",
+    "legacyStoryId": "ibn-amr"
+  },
+  {
+    "rawText": "مسند الإمام أحمد — صحيفته الصادقة.",
+    "workTitle": "مسند الإمام أحمد",
+    "author": null,
+    "context": "صحيفته الصادقة.",
+    "refId": "ref-10",
+    "storyId": "ibn-amr",
+    "legacyStoryId": "ibn-amr"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "ibn-amr",
+    "legacyStoryId": "ibn-amr"
+  },
+  {
+    "rawText": "صحيح البخاري — قراءته جهارةً وفضيلته في القراءة.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "قراءته جهارةً وفضيلته في القراءة.",
+    "refId": "ref-07",
+    "storyId": "ibn-masud",
+    "legacyStoryId": "ibn-masud"
+  },
+  {
+    "rawText": "جامع الترمذي — قصة إسلامه بلبن الغنيم.",
+    "workTitle": "جامع الترمذي",
+    "author": null,
+    "context": "قصة إسلامه بلبن الغنيم.",
+    "refId": "ref-09",
+    "storyId": "ibn-masud",
+    "legacyStoryId": "ibn-masud"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "ibn-masud",
+    "legacyStoryId": "ibn-masud"
+  },
+  {
+    "rawText": "جامع الترمذي — قصة إسلامه.",
+    "workTitle": "جامع الترمذي",
+    "author": null,
+    "context": "قصة إسلامه.",
+    "refId": "ref-09",
+    "storyId": "ibn-salam",
+    "legacyStoryId": "ibn-salam"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "ibn-salam",
+    "legacyStoryId": "ibn-salam"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "ibn-salam",
+    "legacyStoryId": "ibn-salam"
+  },
+  {
+    "rawText": "صحيح مسلم — إسلامه وبشرته بالموت المفرد.",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "إسلامه وبشرته بالموت المفرد.",
+    "refId": "ref-08",
+    "storyId": "abu-dhar",
+    "legacyStoryId": "abu-dhar"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "abu-dhar",
+    "legacyStoryId": "abu-dhar"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "abu-dhar",
+    "legacyStoryId": "abu-dhar"
+  },
+  {
+    "rawText": "صحيح البخاري — حجته في كثرة الرواية.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حجته في كثرة الرواية.",
+    "refId": "ref-07",
+    "storyId": "abu-hurayra",
+    "legacyStoryId": "abu-hurayra"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "abu-hurayra",
+    "legacyStoryId": "abu-hurayra"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "abu-hurayra",
+    "legacyStoryId": "abu-hurayra"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث خدمته عشر سنين.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث خدمته عشر سنين.",
+    "refId": "ref-07",
+    "storyId": "anas",
+    "legacyStoryId": "anas"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "anas",
+    "legacyStoryId": "anas"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "anas",
+    "legacyStoryId": "anas"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — وصية اليمن.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "وصية اليمن.",
+    "refId": "ref-07",
+    "storyId": "muadh",
+    "legacyStoryId": "muadh"
+  },
+  {
+    "rawText": "سنن أبي داود والترمذي — حديث التحكيم.",
+    "workTitle": "سنن أبي داود والترمذي",
+    "author": null,
+    "context": "حديث التحكيم.",
+    "refId": "ref-09",
+    "storyId": "muadh",
+    "legacyStoryId": "muadh"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "muadh",
+    "legacyStoryId": "muadh"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث «إن الله أمري أن أقرأ عليك».",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث «إن الله أمري أن أقرأ عليك».",
+    "refId": "ref-07",
+    "storyId": "ubayy",
+    "legacyStoryId": "ubayy"
+  },
+  {
+    "rawText": "صحيح مسلم — «أقرؤهم أبي».",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "«أقرؤهم أبي».",
+    "refId": "ref-08",
+    "storyId": "ubayy",
+    "legacyStoryId": "ubayy"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "ubayy",
+    "legacyStoryId": "ubayy"
+  },
+  {
+    "rawText": "صحيح البخاري — جمع القرآن في عهد أبي بكر.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "جمع القرآن في عهد أبي بكر.",
+    "refId": "ref-07",
+    "storyId": "zaid-thabit",
+    "legacyStoryId": "zaid-thabit"
+  },
+  {
+    "rawText": "سنن أبي داود — تعلم كتاب السريانية.",
+    "workTitle": "سنن أبي داود",
+    "author": null,
+    "context": "تعلم كتاب السريانية.",
+    "refId": null,
+    "storyId": "zaid-thabit",
+    "legacyStoryId": "zaid-thabit"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "zaid-thabit",
+    "legacyStoryId": "zaid-thabit"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — قصة بحثه والخندق.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "قصة بحثه والخندق.",
+    "refId": "ref-01",
+    "storyId": "salman",
+    "legacyStoryId": "salman"
+  },
+  {
+    "rawText": "جامع الترمذي — حديث «سلمان منا أهل البيت».",
+    "workTitle": "جامع الترمذي",
+    "author": null,
+    "context": "حديث «سلمان منا أهل البيت».",
+    "refId": "ref-09",
+    "storyId": "salman",
+    "legacyStoryId": "salman"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "salman",
+    "legacyStoryId": "salman"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — فداؤه نفسه بالمال.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "فداؤه نفسه بالمال.",
+    "refId": "ref-01",
+    "storyId": "suhayb",
+    "legacyStoryId": "suhayb"
+  },
+  {
+    "rawText": "صحيح البخاري — وصية عمر بصلاة صهيب عليه.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "وصية عمر بصلاة صهيب عليه.",
+    "refId": "ref-07",
+    "storyId": "suhayb",
+    "legacyStoryId": "suhayb"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "suhayb",
+    "legacyStoryId": "suhayb"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — وفده إلى النجاشي.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "وفده إلى النجاشي.",
+    "refId": "ref-01",
+    "storyId": "amr",
+    "legacyStoryId": "amr"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — فتح مصر.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "فتح مصر.",
+    "refId": "ref-03",
+    "storyId": "amr",
+    "legacyStoryId": "amr"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "amr",
+    "legacyStoryId": "amr"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — تجهيز جيش أسامة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "تجهيز جيش أسامة.",
+    "refId": "ref-01",
+    "storyId": "usama",
+    "legacyStoryId": "usama"
+  },
+  {
+    "rawText": "صحيح البخاري — رحيل النبي ﷺ وإرساله.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "رحيل النبي ﷺ وإرساله.",
+    "refId": "ref-07",
+    "storyId": "usama",
+    "legacyStoryId": "usama"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "usama",
+    "legacyStoryId": "usama"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — اهتزاز العرش وحكمه.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "اهتزاز العرش وحكمه.",
+    "refId": "ref-07",
+    "storyId": "saad-muadh",
+    "legacyStoryId": "saad-muadh"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — إسلامه.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "إسلامه.",
+    "refId": "ref-01",
+    "storyId": "saad-muadh",
+    "legacyStoryId": "saad-muadh"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "saad-muadh",
+    "legacyStoryId": "saad-muadh"
+  },
+  {
+    "rawText": "صحيح البخاري — خبر النور ليلة قراءته.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "خبر النور ليلة قراءته.",
+    "refId": "ref-07",
+    "storyId": "asid",
+    "legacyStoryId": "asid"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — إسلامه بيد مصعب.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "إسلامه بيد مصعب.",
+    "refId": "ref-01",
+    "storyId": "asid",
+    "legacyStoryId": "asid"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "asid",
+    "legacyStoryId": "asid"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث المؤاخاة وقصة نصف المال.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث المؤاخاة وقصة نصف المال.",
+    "refId": "ref-07",
+    "storyId": "saad-rabeea",
+    "legacyStoryId": "saad-rabeea"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "saad-rabeea",
+    "legacyStoryId": "saad-rabeea"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "saad-rabeea",
+    "legacyStoryId": "saad-rabeea"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — يوم اليمامة.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "يوم اليمامة.",
+    "refId": "ref-03",
+    "storyId": "bura-a",
+    "legacyStoryId": "bura'a"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "bura-a",
+    "legacyStoryId": "bura'a"
+  },
+  {
+    "rawText": "صحيح البخاري — ذكره في أحاديث أخيه أنس.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "ذكره في أحاديث أخيه أنس.",
+    "refId": "ref-07",
+    "storyId": "bura-a",
+    "legacyStoryId": "bura'a"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث شكواه ووعد النبي ﷺ.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث شكواه ووعد النبي ﷺ.",
+    "refId": "ref-07",
+    "storyId": "khabbab",
+    "legacyStoryId": "khabbab"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "khabbab",
+    "legacyStoryId": "khabbab"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "khabbab",
+    "legacyStoryId": "khabbab"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — عذاب آل ياسر.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "عذاب آل ياسر.",
+    "refId": "ref-01",
+    "storyId": "yasir",
+    "legacyStoryId": "yasir"
+  },
+  {
+    "rawText": "سنن ابن ماجه ومسند أحمد — «صبرًا آل ياسر».",
+    "workTitle": "سنن ابن ماجه ومسند أحمد",
+    "author": null,
+    "context": "«صبرًا آل ياسر».",
+    "refId": "ref-10",
+    "storyId": "yasir",
+    "legacyStoryId": "yasir"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "yasir",
+    "legacyStoryId": "yasir"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — هجرتاه إلى الحبشة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "هجرتاه إلى الحبشة.",
+    "refId": "ref-01",
+    "storyId": "uthman-mazun",
+    "legacyStoryId": "uthman-mazun"
+  },
+  {
+    "rawText": "صحيح البخاري — نهيه عن التبتل.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "نهيه عن التبتل.",
+    "refId": "ref-07",
+    "storyId": "uthman-mazun",
+    "legacyStoryId": "uthman-mazun"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "uthman-mazun",
+    "legacyStoryId": "uthman-mazun"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — قصته يوم أُحد.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "قصته يوم أُحد.",
+    "refId": "ref-01",
+    "storyId": "hanzala",
+    "legacyStoryId": "hanzala"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "hanzala",
+    "legacyStoryId": "hanzala"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "hanzala",
+    "legacyStoryId": "hanzala"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — مؤتة وشعره الأخير.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "مؤتة وشعره الأخير.",
+    "refId": "ref-01",
+    "storyId": "ibn-rawaha",
+    "legacyStoryId": "ibn-rawaha"
+  },
+  {
+    "rawText": "صحيح البخاري — شعره في رفض الهدايا.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "شعره في رفض الهدايا.",
+    "refId": "ref-07",
+    "storyId": "ibn-rawaha",
+    "legacyStoryId": "ibn-rawaha"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "ibn-rawaha",
+    "legacyStoryId": "ibn-rawaha"
+  },
+  {
+    "rawText": "سنن أبي داود وجامع الترمذي — قصة الجملة.",
+    "workTitle": "سنن أبي داود وجامع الترمذي",
+    "author": null,
+    "context": "قصة الجملة.",
+    "refId": "ref-09",
+    "storyId": "jabir",
+    "legacyStoryId": "jabir"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "jabir",
+    "legacyStoryId": "jabir"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "jabir",
+    "legacyStoryId": "jabir"
+  },
+  {
+    "rawText": "جامع الترمذي ومسند أحمد — حديث العشرة المبشرين.",
+    "workTitle": "جامع الترمذي ومسند أحمد",
+    "author": null,
+    "context": "حديث العشرة المبشرين.",
+    "refId": "ref-09",
+    "storyId": "said-zayd",
+    "legacyStoryId": "said-zayd"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "said-zayd",
+    "legacyStoryId": "said-zayd"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "said-zayd",
+    "legacyStoryId": "said-zayd"
+  },
+  {
+    "rawText": "جامع الترمذي — أوصيته.",
+    "workTitle": "جامع الترمذي",
+    "author": null,
+    "context": "أوصيته.",
+    "refId": "ref-09",
+    "storyId": "abu-darda",
+    "legacyStoryId": "abu-darda"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد — توبته وتركه التجارة.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد",
+    "context": "توبته وتركه التجارة.",
+    "refId": "ref-04",
+    "storyId": "abu-darda",
+    "legacyStoryId": "abu-darda"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "abu-darda",
+    "legacyStoryId": "abu-darda"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث المزامير.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث المزامير.",
+    "refId": "ref-07",
+    "storyId": "abu-musa",
+    "legacyStoryId": "abu-musa"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "abu-musa",
+    "legacyStoryId": "abu-musa"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "abu-musa",
+    "legacyStoryId": "abu-musa"
+  },
+  {
+    "rawText": "جامع الترمذي — حديثه في الصيد.",
+    "workTitle": "جامع الترمذي",
+    "author": null,
+    "context": "حديثه في الصيد.",
+    "refId": "ref-09",
+    "storyId": "adi",
+    "legacyStoryId": "adi"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — إسلامه.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "إسلامه.",
+    "refId": "ref-03",
+    "storyId": "adi",
+    "legacyStoryId": "adi"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "adi",
+    "legacyStoryId": "adi"
+  },
+  {
+    "rawText": "صحيح مسلم — حديث الجاسوسة ولقاء الدجال.",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "حديث الجاسوسة ولقاء الدجال.",
+    "refId": "ref-08",
+    "storyId": "tamim",
+    "legacyStoryId": "tamim"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "tamim",
+    "legacyStoryId": "tamim"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "tamim",
+    "legacyStoryId": "tamim"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — فتوح الشام.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "فتوح الشام.",
+    "refId": "ref-03",
+    "storyId": "khalid-said",
+    "legacyStoryId": "khalid-said"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "khalid-said",
+    "legacyStoryId": "khalid-said"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "khalid-said",
+    "legacyStoryId": "khalid-said"
+  },
+  {
+    "rawText": "صحيح البخاري — رواياته الطويلة عن الغزوات.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "رواياته الطويلة عن الغزوات.",
+    "refId": "ref-07",
+    "storyId": "abu-qatada",
+    "legacyStoryId": "abu-qatada"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "abu-qatada",
+    "legacyStoryId": "abu-qatada"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "abu-qatada",
+    "legacyStoryId": "abu-qatada"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد — ولاياته.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد",
+    "context": "ولاياته.",
+    "refId": "ref-04",
+    "storyId": "ubada",
+    "legacyStoryId": "ubada"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "ubada",
+    "legacyStoryId": "ubada"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "ubada",
+    "legacyStoryId": "ubada"
+  },
+  {
+    "rawText": "صحيح البخاري — قصة كعب بن الأشرف.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "قصة كعب بن الأشرف.",
+    "refId": "ref-07",
+    "storyId": "muhammad-muslama",
+    "legacyStoryId": "muhammad-muslama"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام.",
+    "context": null,
+    "refId": "ref-01",
+    "storyId": "muhammad-muslama",
+    "legacyStoryId": "muhammad-muslama"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "muhammad-muslama",
+    "legacyStoryId": "muhammad-muslama"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — «فاطمة بضعة مني».",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "«فاطمة بضعة مني».",
+    "refId": "ref-07",
+    "storyId": "fatima",
+    "legacyStoryId": "fatima"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "fatima",
+    "legacyStoryId": "fatima"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "fatima",
+    "legacyStoryId": "fatima"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث المصاحف وطلبها منها.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث المصاحف وطلبها منها.",
+    "refId": "ref-07",
+    "storyId": "hafsa",
+    "legacyStoryId": "hafsa"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "hafsa",
+    "legacyStoryId": "hafsa"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "hafsa",
+    "legacyStoryId": "hafsa"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث «أطالت يداها» ونزول الحجاب.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث «أطالت يداها» ونزول الحجاب.",
+    "refId": "ref-07",
+    "storyId": "zaynab-jahsh",
+    "legacyStoryId": "zaynab-jahsh"
+  },
+  {
+    "rawText": "سورة الأحزاب، الآية ٣٧.",
+    "workTitle": "سورة الأحزاب، الآية ٣٧.",
+    "author": null,
+    "context": null,
+    "refId": null,
+    "storyId": "zaynab-jahsh",
+    "legacyStoryId": "zaynab-jahsh"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "zaynab-jahsh",
+    "legacyStoryId": "zaynab-jahsh"
+  },
+  {
+    "rawText": "صحيح البخاري — قصة النطاقين وآية أمها.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "قصة النطاقين وآية أمها.",
+    "refId": "ref-07",
+    "storyId": "asma-abubakr",
+    "legacyStoryId": "asma-abubakr"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "asma-abubakr",
+    "legacyStoryId": "asma-abubakr"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "asma-abubakr",
+    "legacyStoryId": "asma-abubakr"
+  },
+  {
+    "rawText": "جامع الترمذي ومسند أحمد — بشارة جعفر.",
+    "workTitle": "جامع الترمذي ومسند أحمد",
+    "author": null,
+    "context": "بشارة جعفر.",
+    "refId": "ref-09",
+    "storyId": "asma-umays",
+    "legacyStoryId": "asma-umays"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "asma-umays",
+    "legacyStoryId": "asma-umays"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "asma-umays",
+    "legacyStoryId": "asma-umays"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — رعايتها للنبي ﷺ.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "رعايتها للنبي ﷺ.",
+    "refId": "ref-01",
+    "storyId": "umm-ayman",
+    "legacyStoryId": "umm-ayman"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "umm-ayman",
+    "legacyStoryId": "umm-ayman"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "umm-ayman",
+    "legacyStoryId": "umm-ayman"
+  },
+  {
+    "rawText": "صحيح مسلم — قصة ابنها وصبرها.",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "قصة ابنها وصبرها.",
+    "refId": "ref-08",
+    "storyId": "umm-sulaym",
+    "legacyStoryId": "umm-sulaym"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — إسلام أبي طلحة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "إسلام أبي طلحة.",
+    "refId": "ref-01",
+    "storyId": "umm-sulaym",
+    "legacyStoryId": "umm-sulaym"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "umm-sulaym",
+    "legacyStoryId": "umm-sulaym"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد — تعليمها لحفصة.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد",
+    "context": "تعليمها لحفصة.",
+    "refId": "ref-04",
+    "storyId": "shifa",
+    "legacyStoryId": "shifa"
+  },
+  {
+    "rawText": "سنن أبي داود — إجازتها للرقية.",
+    "workTitle": "سنن أبي داود",
+    "author": null,
+    "context": "إجازتها للرقية.",
+    "refId": null,
+    "storyId": "shifa",
+    "legacyStoryId": "shifa"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "shifa",
+    "legacyStoryId": "shifa"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي — قصة عذاب الزبير.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي",
+    "context": "قصة عذاب الزبير.",
+    "refId": "ref-02",
+    "storyId": "safiyya",
+    "legacyStoryId": "safiyya"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — يوم الخندق.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "يوم الخندق.",
+    "refId": "ref-01",
+    "storyId": "safiyya",
+    "legacyStoryId": "safiyya"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "safiyya",
+    "legacyStoryId": "safiyya"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث غزو البحر وبشارتها.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث غزو البحر وبشارتها.",
+    "refId": "ref-07",
+    "storyId": "umm-haram",
+    "legacyStoryId": "umm-haram"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — فتح قبرص.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "فتح قبرص.",
+    "refId": "ref-03",
+    "storyId": "umm-haram",
+    "legacyStoryId": "umm-haram"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "umm-haram",
+    "legacyStoryId": "umm-haram"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "khwla",
+    "legacyStoryId": "khwla"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "khwla",
+    "legacyStoryId": "khwla"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "khwla",
+    "legacyStoryId": "khwla"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "lubaba",
+    "legacyStoryId": "lubaba"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "lubaba",
+    "legacyStoryId": "lubaba"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "lubaba",
+    "legacyStoryId": "lubaba"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — إسلامه.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "إسلامه.",
+    "refId": "ref-03",
+    "storyId": "abu-sufyan",
+    "legacyStoryId": "abu-sufyan"
+  },
+  {
+    "rawText": "صحيح البخاري ومسلم — رواياته.",
+    "workTitle": "صحيح البخاري ومسلم",
+    "author": null,
+    "context": "رواياته.",
+    "refId": "ref-07",
+    "storyId": "abu-sufyan",
+    "legacyStoryId": "abu-sufyan"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "abu-sufyan",
+    "legacyStoryId": "abu-sufyan"
+  },
+  {
+    "rawText": "جامع الترمذي وسنن أبي داود — دعاء النبي ﷺ له.",
+    "workTitle": "جامع الترمذي وسنن أبي داود",
+    "author": null,
+    "context": "دعاء النبي ﷺ له.",
+    "refId": "ref-09",
+    "storyId": "muawiya",
+    "legacyStoryId": "muawiya"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "muawiya",
+    "legacyStoryId": "muawiya"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "muawiya",
+    "legacyStoryId": "muawiya"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — الطاعون العمواس.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "الطاعون العمواس.",
+    "refId": "ref-03",
+    "storyId": "yazid-abi-sufyan",
+    "legacyStoryId": "yazid-abi-sufyan"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "yazid-abi-sufyan",
+    "legacyStoryId": "yazid-abi-sufyan"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — الحديبية والفتح.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "الحديبية والفتح.",
+    "refId": "ref-01",
+    "storyId": "suhayl-amr",
+    "legacyStoryId": "suhayl-amr"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "suhayl-amr",
+    "legacyStoryId": "suhayl-amr"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث «اترك يدك».",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث «اترك يدك».",
+    "refId": "ref-07",
+    "storyId": "hakim-hizam",
+    "legacyStoryId": "hakim-hizam"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر — ولادته في الكعبة.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر",
+    "context": "ولادته في الكعبة.",
+    "refId": "ref-06",
+    "storyId": "hakim-hizam",
+    "legacyStoryId": "hakim-hizam"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — قصة المفاتيح يوم الفتح.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "قصة المفاتيح يوم الفتح.",
+    "refId": "ref-01",
+    "storyId": "uthman-talha",
+    "legacyStoryId": "uthman-talha"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "uthman-talha",
+    "legacyStoryId": "uthman-talha"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — إسلامه.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "إسلامه.",
+    "refId": "ref-01",
+    "storyId": "ikrima",
+    "legacyStoryId": "ikrima"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — استشهاده باليرموك.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "استشهاده باليرموك.",
+    "refId": "ref-03",
+    "storyId": "ikrima",
+    "legacyStoryId": "ikrima"
+  },
+  {
+    "rawText": "صحيح البخاري — حديث الرسالة والعفو.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديث الرسالة والعفو.",
+    "refId": "ref-07",
+    "storyId": "hatib",
+    "legacyStoryId": "hatib"
+  },
+  {
+    "rawText": "سورة الممتحنة، الآيتان ١–٢.",
+    "workTitle": "سورة الممتحنة، الآيتان ١–٢.",
+    "author": null,
+    "context": null,
+    "refId": null,
+    "storyId": "hatib",
+    "legacyStoryId": "hatib"
+  },
+  {
+    "rawText": "سورة المائدة، الآية ١٠٦.",
+    "workTitle": "سورة المائدة، الآية ١٠٦.",
+    "author": null,
+    "context": null,
+    "refId": null,
+    "storyId": "khuzayma",
+    "legacyStoryId": "khuzayma"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "khuzayma",
+    "legacyStoryId": "khuzayma"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام.",
+    "context": null,
+    "refId": "ref-01",
+    "storyId": "ayyash",
+    "legacyStoryId": "ayyash"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "ayyash",
+    "legacyStoryId": "ayyash"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — رواياته.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "رواياته.",
+    "refId": "ref-07",
+    "storyId": "saad-khudri",
+    "legacyStoryId": "saad-khudri"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "saad-khudri",
+    "legacyStoryId": "saad-khudri"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث رؤيا الأذان.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث رؤيا الأذان.",
+    "refId": "ref-07",
+    "storyId": "abdullah-zayd",
+    "legacyStoryId": "abdullah-zayd"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام.",
+    "context": null,
+    "refId": "ref-01",
+    "storyId": "abdullah-zayd",
+    "legacyStoryId": "abdullah-zayd"
+  },
+  {
+    "rawText": "صحيح مسلم — حديث الفتن عند حذيفة.",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "حديث الفتن عند حذيفة.",
+    "refId": "ref-08",
+    "storyId": "hudhayfa",
+    "legacyStoryId": "hudhayfa"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "hudhayfa",
+    "legacyStoryId": "hudhayfa"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — تكريم النبي ﷺ له.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "تكريم النبي ﷺ له.",
+    "refId": "ref-07",
+    "storyId": "hassan",
+    "legacyStoryId": "hassan"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "hassan",
+    "legacyStoryId": "hassan"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — حديث كعب بن مالك الطويل.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "حديث كعب بن مالك الطويل.",
+    "refId": "ref-07",
+    "storyId": "kaab-malik",
+    "legacyStoryId": "kaab-malik"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "kaab-malik",
+    "legacyStoryId": "kaab-malik"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "thabit-qays",
+    "legacyStoryId": "thabit-qays"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — اليمامة.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "اليمامة.",
+    "refId": "ref-03",
+    "storyId": "thabit-qays",
+    "legacyStoryId": "thabit-qays"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — بيعة العقبة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "بيعة العقبة.",
+    "refId": "ref-01",
+    "storyId": "bashir-saad",
+    "legacyStoryId": "bashir-saad"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "bashir-saad",
+    "legacyStoryId": "bashir-saad"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — البيعة.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "البيعة.",
+    "refId": "ref-01",
+    "storyId": "saad-ubada",
+    "legacyStoryId": "saad-ubada"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "saad-ubada",
+    "legacyStoryId": "saad-ubada"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — إسلامه وجهاده.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "إسلامه وجهاده.",
+    "refId": "ref-01",
+    "storyId": "abu-talha",
+    "legacyStoryId": "abu-talha"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "abu-talha",
+    "legacyStoryId": "abu-talha"
+  },
+  {
+    "rawText": "صحيح البخاري — حديثه الطويل يوم الأحزاب.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "حديثه الطويل يوم الأحزاب.",
+    "refId": "ref-07",
+    "storyId": "salama-aku",
+    "legacyStoryId": "salama-aku"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — الردة.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "الردة.",
+    "refId": "ref-03",
+    "storyId": "salama-aku",
+    "legacyStoryId": "salama-aku"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — اليمامة.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "اليمامة.",
+    "refId": "ref-03",
+    "storyId": "zayd-khattab",
+    "legacyStoryId": "zayd-khattab"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "zayd-khattab",
+    "legacyStoryId": "zayd-khattab"
+  },
+  {
+    "rawText": "صحيح البخاري — خبر بئر معونة.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "خبر بئر معونة.",
+    "refId": "ref-07",
+    "storyId": "asim-thabit",
+    "legacyStoryId": "asim-thabit"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "asim-thabit",
+    "legacyStoryId": "asim-thabit"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام.",
+    "context": null,
+    "refId": "ref-01",
+    "storyId": "amr-jumuh",
+    "legacyStoryId": "amr-jumuh"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — أُحد.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "أُحد.",
+    "refId": "ref-03",
+    "storyId": "amr-jumuh",
+    "legacyStoryId": "amr-jumuh"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — أحاديثه في الزراعة.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "أحاديثه في الزراعة.",
+    "refId": "ref-07",
+    "storyId": "rafi-khadij",
+    "legacyStoryId": "rafi-khadij"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "rafi-khadij",
+    "legacyStoryId": "rafi-khadij"
+  },
+  {
+    "rawText": "صحيح البخاري — إسلامه وهدم ذي الخلسة.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "إسلامه وهدم ذي الخلسة.",
+    "refId": "ref-07",
+    "storyId": "jarir",
+    "legacyStoryId": "jarir"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "jarir",
+    "legacyStoryId": "jarir"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — القادسية.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "القادسية.",
+    "refId": "ref-03",
+    "storyId": "rabia-aamir",
+    "legacyStoryId": "rabia-aamir"
+  },
+  {
+    "rawText": "كتب السير والتواريخ المبكرة.",
+    "workTitle": "كتب السير والتواريخ المبكرة.",
+    "author": null,
+    "context": null,
+    "refId": null,
+    "storyId": "rabia-aamir",
+    "legacyStoryId": "rabia-aamir"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "burayda",
+    "legacyStoryId": "burayda"
+  },
+  {
+    "rawText": "صحيح مسلم — رواياته.",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "رواياته.",
+    "refId": "ref-08",
+    "storyId": "burayda",
+    "legacyStoryId": "burayda"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "zayd-arqam",
+    "legacyStoryId": "zayd-arqam"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "zayd-arqam",
+    "legacyStoryId": "zayd-arqam"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "uqba-aamir",
+    "legacyStoryId": "uqba-aamir"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "uqba-aamir",
+    "legacyStoryId": "uqba-aamir"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — الفتوحات والطاعون.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "الفتوحات والطاعون.",
+    "refId": "ref-03",
+    "storyId": "shurahbil",
+    "legacyStoryId": "shurahbil"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "shurahbil",
+    "legacyStoryId": "shurahbil"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — تأسيس البصرة.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "تأسيس البصرة.",
+    "refId": "ref-03",
+    "storyId": "utbah-ghazwan",
+    "legacyStoryId": "utbah-ghazwan"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "utbah-ghazwan",
+    "legacyStoryId": "utbah-ghazwan"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "mughira",
+    "legacyStoryId": "mughira"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "mughira",
+    "legacyStoryId": "mughira"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — نهاوند.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "نهاوند.",
+    "refId": "ref-03",
+    "storyId": "numan-muqarrin",
+    "legacyStoryId": "numan-muqarrin"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "numan-muqarrin",
+    "legacyStoryId": "numan-muqarrin"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "iyad-ghannam",
+    "legacyStoryId": "iyad-ghannam"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "iyad-ghannam",
+    "legacyStoryId": "iyad-ghannam"
+  },
+  {
+    "rawText": "صحيح البخاري — بشارة الرزق.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "بشارة الرزق.",
+    "refId": "ref-07",
+    "storyId": "abdulrahman-abubakr",
+    "legacyStoryId": "abdulrahman-abubakr"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "abdulrahman-abubakr",
+    "legacyStoryId": "abdulrahman-abubakr"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "qays-saad",
+    "legacyStoryId": "qays-saad"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "qays-saad",
+    "legacyStoryId": "qays-saad"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "abdullah-abuawfa",
+    "legacyStoryId": "abdullah-abuawfa"
+  },
+  {
+    "rawText": "صحيح مسلم — رواياته.",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "رواياته.",
+    "refId": "ref-08",
+    "storyId": "abdullah-abuawfa",
+    "legacyStoryId": "abdullah-abuawfa"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "uthman-abialas",
+    "legacyStoryId": "uthman-abialas"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "uthman-abialas",
+    "legacyStoryId": "uthman-abialas"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "muqil-yasar",
+    "legacyStoryId": "muqil-yasar"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "muqil-yasar",
+    "legacyStoryId": "muqil-yasar"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "aban-said",
+    "legacyStoryId": "aban-said"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "aban-said",
+    "legacyStoryId": "aban-said"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — رسائل الملوك.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "رسائل الملوك.",
+    "refId": "ref-01",
+    "storyId": "dihya",
+    "legacyStoryId": "dihya"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "dihya",
+    "legacyStoryId": "dihya"
+  },
+  {
+    "rawText": "سنن أبي داود — حديث الأربعة بالقرآن.",
+    "workTitle": "سنن أبي داود",
+    "author": null,
+    "context": "حديث الأربعة بالقرآن.",
+    "refId": null,
+    "storyId": "salim-mawla",
+    "legacyStoryId": "salim-mawla"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير — اليمامة.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير",
+    "context": "اليمامة.",
+    "refId": "ref-03",
+    "storyId": "salim-mawla",
+    "legacyStoryId": "salim-mawla"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "amr-hamiq",
+    "legacyStoryId": "amr-hamiq"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "amr-hamiq",
+    "legacyStoryId": "amr-hamiq"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "hujr-adi",
+    "legacyStoryId": "hujr-adi"
+  },
+  {
+    "rawText": "«البداية والنهاية» لابن كثير.",
+    "workTitle": "البداية والنهاية",
+    "author": "ابن كثير.",
+    "context": null,
+    "refId": "ref-03",
+    "storyId": "hujr-adi",
+    "legacyStoryId": "hujr-adi"
+  },
+  {
+    "rawText": "جامع الترمذي — دعاء الأعمى.",
+    "workTitle": "جامع الترمذي",
+    "author": null,
+    "context": "دعاء الأعمى.",
+    "refId": "ref-09",
+    "storyId": "uthman-hunayf",
+    "legacyStoryId": "uthman-hunayf"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "uthman-hunayf",
+    "legacyStoryId": "uthman-hunayf"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "amr-umiyya",
+    "legacyStoryId": "amr-umiyya"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "amr-umiyya",
+    "legacyStoryId": "amr-umiyya"
+  },
+  {
+    "rawText": "«السيرة النبوية» لابن هشام — العقبة الأولى.",
+    "workTitle": "السيرة النبوية",
+    "author": "ابن هشام",
+    "context": "العقبة الأولى.",
+    "refId": "ref-01",
+    "storyId": "naim-masud",
+    "legacyStoryId": "naim-masud"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "naim-masud",
+    "legacyStoryId": "naim-masud"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — ترتيب الصفوف.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "ترتيب الصفوف.",
+    "refId": "ref-07",
+    "storyId": "abu-masud",
+    "legacyStoryId": "abu-masud"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "abu-masud",
+    "legacyStoryId": "abu-masud"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "kaab-ujra",
+    "legacyStoryId": "kaab-ujra"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "kaab-ujra",
+    "legacyStoryId": "kaab-ujra"
+  },
+  {
+    "rawText": "صحيح البخاري — إهدائها يومها لعائشة.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "إهدائها يومها لعائشة.",
+    "refId": "ref-07",
+    "storyId": "sawda",
+    "legacyStoryId": "sawda"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "sawda",
+    "legacyStoryId": "sawda"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "maymuna",
+    "legacyStoryId": "maymuna"
+  },
+  {
+    "rawText": "تفاسير سورة الأحزاب عند المفسّرين.",
+    "workTitle": "تفاسير سورة الأحزاب عند المفسّرين.",
+    "author": null,
+    "context": null,
+    "refId": null,
+    "storyId": "maymuna",
+    "legacyStoryId": "maymuna"
+  },
+  {
+    "rawText": "صحيح مسلم — دعاء الجويرية.",
+    "workTitle": "صحيح مسلم",
+    "author": null,
+    "context": "دعاء الجويرية.",
+    "refId": "ref-08",
+    "storyId": "juwayriya",
+    "legacyStoryId": "juwayriya"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "juwayriya",
+    "legacyStoryId": "juwayriya"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "umm-habiba",
+    "legacyStoryId": "umm-habiba"
+  },
+  {
+    "rawText": "«سير أعلام النبلاء» للذهبي.",
+    "workTitle": "سير أعلام النبلاء",
+    "author": "لذهبي.",
+    "context": null,
+    "refId": "ref-02",
+    "storyId": "umm-habiba",
+    "legacyStoryId": "umm-habiba"
+  },
+  {
+    "rawText": "صحيح البخاري — إسلامها وتزويجها.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "إسلامها وتزويجها.",
+    "refId": "ref-07",
+    "storyId": "safiyya-bint-huyayy",
+    "legacyStoryId": "safiyya-bint-huyayy"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "safiyya-bint-huyayy",
+    "legacyStoryId": "safiyya-bint-huyayy"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "zaynab-khuzayma",
+    "legacyStoryId": "zaynab-khuzayma"
+  },
+  {
+    "rawText": "«الاستيعاب» لابن عبد البر.",
+    "workTitle": "الاستيعاب",
+    "author": "ابن عبد البر.",
+    "context": null,
+    "refId": "ref-05",
+    "storyId": "zaynab-khuzayma",
+    "legacyStoryId": "zaynab-khuzayma"
+  },
+  {
+    "rawText": "سورة المجادلة كاملة.",
+    "workTitle": "سورة المجادلة كاملة.",
+    "author": null,
+    "context": null,
+    "refId": null,
+    "storyId": "khawla-thalaba",
+    "legacyStoryId": "khawla-thalaba"
+  },
+  {
+    "rawText": "صحيحا البخاري ومسلم — سبب نزولها.",
+    "workTitle": "صحيحا البخاري ومسلم",
+    "author": null,
+    "context": "سبب نزولها.",
+    "refId": "ref-07",
+    "storyId": "khawla-thalaba",
+    "legacyStoryId": "khawla-thalaba"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد.",
+    "context": null,
+    "refId": "ref-04",
+    "storyId": "umm-attiya",
+    "legacyStoryId": "umm-attiya"
+  },
+  {
+    "rawText": "«الإصابة» لابن حجر.",
+    "workTitle": "الإصابة",
+    "author": "ابن حجر.",
+    "context": null,
+    "refId": "ref-06",
+    "storyId": "umm-attiya",
+    "legacyStoryId": "umm-attiya"
+  },
+  {
+    "rawText": "صحيح البخاري — قصة دارها يوم الفتح.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "قصة دارها يوم الفتح.",
+    "refId": "ref-07",
+    "storyId": "umm-hani",
+    "legacyStoryId": "umm-hani"
+  },
+  {
+    "rawText": "سنن أبي داود — حديث الوتر عن فاطمة.",
+    "workTitle": "سنن أبي داود",
+    "author": null,
+    "context": "حديث الوتر عن فاطمة.",
+    "refId": null,
+    "storyId": "umm-hani",
+    "legacyStoryId": "umm-hani"
+  },
+  {
+    "rawText": "صحيح البخاري — أخبارها في بيت النبوءة.",
+    "workTitle": "صحيح البخاري",
+    "author": null,
+    "context": "أخبارها في بيت النبوءة.",
+    "refId": "ref-07",
+    "storyId": "umm-khalid",
+    "legacyStoryId": "umm-khalid"
+  },
+  {
+    "rawText": "«الطبقات الكبرى» لابن سعد — نساء المهاجرات.",
+    "workTitle": "الطبقات الكبرى",
+    "author": "ابن سعد",
+    "context": "نساء المهاجرات.",
+    "refId": "ref-04",
+    "storyId": "umm-khalid",
+    "legacyStoryId": "umm-khalid"
+  }
+]

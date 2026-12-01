@@ -1,0 +1,125 @@
+# -------------------------------------------------------------
+# Siyar Al-Sahaba — Root Git Ignore Configuration
+# -------------------------------------------------------------
+
+# Flutter / Dart / Pub build artifacts
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.widget_preview/
+
+# Android Studio & Gradle
+.gradle/
+android/.gradle/
+android/.kotlin/
+android/app/debug/
+android/app/profile/
+android/app/release/
+**/build/
+local.properties
+android/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+captures/
+gradle-wrapper.jar
+
+# JVM / Crash / System logs
+*.log
+*-debug.log
+hs_err_pid*
+firestore-debug.log
+ui-debug.log
+
+# -------------------------------------------------------------
+# SECRETS & SIGNING CREDENTIALS (CRITICAL: NEVER COMMIT)
+# -------------------------------------------------------------
+*.jks
+*.keystore
+**/upload-keystore.jks
+key.properties
+**/key.properties
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+service-account*.json
+
+# -------------------------------------------------------------
+# Binary & Executable Artifacts
+# -------------------------------------------------------------
+*.apk
+*.aab
+*.ipa
+isar.dll
+
+# -------------------------------------------------------------
+# IDE & Editor Configuration
+# -------------------------------------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+
+# -------------------------------------------------------------
+# Node.js & Cloud Functions Build Outputs
+# -------------------------------------------------------------
+node_modules/
+functions/node_modules/
+functions/lib/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -------------------------------------------------------------
+# Firebase CLI local state
+# -------------------------------------------------------------
+.firebase/
+
+# -------------------------------------------------------------
+# Operating System files
+# -------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# -------------------------------------------------------------
+# Legacy Static Website (Pre-Flutter Prototype)
+# Preserved on disk; not part of production Flutter repository
+# -------------------------------------------------------------
+/index.html
+/css/
+/js/
+
+# -------------------------------------------------------------
+# Internal AI, Agent Continuity, and Migration Reports
+# Preserved on disk; excluded from GitHub repository
+# -------------------------------------------------------------
+.ai/
+.kilo/
+scratch/
+tool/
+PROJECT_PHASE_STATE.md
+walkthrough.md
+STEP_*.md
+CHILDREN_*.md
+FINAL_*.md
+FIREBASE_*.md
+PRODUCTION_*.md
+POST_*.md
+WEB_*.md
+YOUTUBE_*.md
+docs/*_REPORT.md
+docs/phase-*.md
+docs/project-audit.md

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ref-01",
+    "title": "السِّيرة النبوية",
+    "author": "ابن هشام عبد الملك (ت ٢١٨هـ)",
+    "deathYear": "833",
+    "deathYearAH": 218,
+    "sortOrder": 1
+  },
+  {
+    "id": "ref-02",
+    "title": "سير أعلام النبلاء",
+    "author": "شمس الدين الذهبي (ت ٧٤٨هـ)",
+    "deathYear": "1348",
+    "deathYearAH": 748,
+    "sortOrder": 2
+  },
+  {
+    "id": "ref-03",
+    "title": "البداية والنهاية",
+    "author": "ابن كثير الدمشقي (ت ٧٧٤هـ)",
+    "deathYear": "1373",
+    "deathYearAH": 774,
+    "sortOrder": 3
+  },
+  {
+    "id": "ref-04",
+    "title": "الطبقات الكبرى",
+    "author": "محمد بن سعد (ت ٢٣٠هـ)",
+    "deathYear": "845",
+    "deathYearAH": 230,
+    "sortOrder": 4
+  },
+  {
+    "id": "ref-05",
+    "title": "الاستيعاب في معرفة الأصحاب",
+    "author": "ابن عبد البر (ت ٤٦٣هـ)",
+    "deathYear": "1071",
+    "deathYearAH": 463,
+    "sortOrder": 5
+  },
+  {
+    "id": "ref-06",
+    "title": "الإصابة في تمييز الصحابة",
+    "author": "ابن حجر العسقلاني (ت ٨٥٢هـ)",
+    "deathYear": "1449",
+    "deathYearAH": 852,
+    "sortOrder": 6
+  },
+  {
+    "id": "ref-07",
+    "title": "صحيح البخاري",
+    "author": "الإمام محمد بن إسماعيل البخاري (ت ٢٥٦هـ)",
+    "deathYear": "870",
+    "deathYearAH": 256,
+    "sortOrder": 7
+  },
+  {
+    "id": "ref-08",
+    "title": "صحيح مسلم",
+    "author": "الإمام مسلم بن الحجاج (ت ٢٦١هـ)",
+    "deathYear": "875",
+    "deathYearAH": 261,
+    "sortOrder": 8
+  },
+  {
+    "id": "ref-09",
+    "title": "جامع الترمذي",
+    "author": "الإمام محمد بن عيسى الترمذي (ت ٢٧٩هـ)",
+    "deathYear": "892",
+    "deathYearAH": 279,
+    "sortOrder": 9
+  },
+  {
+    "id": "ref-10",
+    "title": "مسند الإمام أحمد",
+    "author": "الإمام أحمد بن حنبل (ت ٢٤١هـ)",
+    "deathYear": "855",
+    "deathYearAH": 241,
+    "sortOrder": 10
+  }
+]

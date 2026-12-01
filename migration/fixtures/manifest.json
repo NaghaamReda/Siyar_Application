@@ -1,0 +1,34 @@
+{
+  "sourceFile": "index.html",
+  "sourceSha256": "fe66fbb912fbb3fcd2a1e579c2e0c106439f34ca76d72a5859e3578c1a448abd",
+  "fixtures": {
+    "stories.json": {
+      "recordCount": 127,
+      "sha256": "2802a5147a4c4b43c4ed8523e1a7c5d941a197cb3eb2c5ae602dc0f55b86492a"
+    },
+    "categories.json": {
+      "recordCount": 6,
+      "sha256": "0b54d7554ff45019d4afdb783ea18ce159e33e203cd7c0d9f2fc509bb91aae33"
+    },
+    "timeline_events.json": {
+      "recordCount": 14,
+      "sha256": "672360de0f80695e1803cd0f48115ce2312bda7b75791ab49c5b0b1da6acd998"
+    },
+    "reference_works.json": {
+      "recordCount": 10,
+      "sha256": "e39c01e1b1573d602ba718a30a0d5d9f37372ceaf8b33dea1c67597810efc2ba"
+    },
+    "wisdom_articles.json": {
+      "recordCount": 3,
+      "sha256": "dd77216cfba717c702e98fb320648fef118068c884c8c2936b81f358451150c8"
+    },
+    "quotes.json": {
+      "recordCount": 3,
+      "sha256": "f300fc9b39eacc4b2bf1ef9a3381272d80006e2a0de4404dd84b67c474f68160"
+    },
+    "citations.json": {
+      "recordCount": 344,
+      "sha256": "94c531d7e0d27606555f6aa7c9e35441095db2386eb1ca6a7a7307b2f5b594e3"
+    }
+  }
+}

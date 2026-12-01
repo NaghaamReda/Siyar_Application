@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "119118406738",
+    "project_id": "siyar-sahaba",
+    "storage_bucket": "siyar-sahaba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:119118406738:android:7151db1ec59417b1942b8b",
+        "android_client_info": {
+          "package_name": "com.siyar.alsahaba.siyar_al_sahaba"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "119118406738-ndqau29q1lcde7ma0g4j8kkl5jta7b8s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.siyar.alsahaba.siyar_al_sahaba",
+            "certificate_hash": "0c6d8df67e81ef49cef4b125d0eb92b118bb332c"
+          }
+        },
+        {
+          "client_id": "119118406738-lrar6r2l1koq1ns5i7j7ks09g7e8mndp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4525y_49tWGWqVPsy0lmXZLhs0hbYPkM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "119118406738-lrar6r2l1koq1ns5i7j7ks09g7e8mndp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "119118406738-gktdcmefkret67p8pseuen273ja2e62k.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.siyar.alsahaba.siyarAlSahaba"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

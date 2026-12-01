@@ -1,0 +1,256 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper Functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() && request.auth.token.admin == true;
+    }
+
+    // -------------------------------------------------------------
+    // Public Content Collections
+    // World readable when published, writable exclusively by Admin
+    // Hardened with minimal schema & type verification
+    // -------------------------------------------------------------
+
+    match /stories/{storyId} {
+      allow read: if resource.data.isPublished == true || isAdmin();
+      allow create, update: if isAdmin()
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0;
+      allow delete: if isAdmin();
+    }
+
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow create, update: if isAdmin()
+        && request.resource.data.nameAr is string
+        && request.resource.data.nameAr.size() > 0;
+      allow delete: if isAdmin();
+    }
+
+    match /timeline/{eventId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /timeline_events/{eventId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /references/{refId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /reference_works/{refId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /wisdom/{articleId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /wisdom_articles/{articleId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /quotes/{quoteId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    match /achievements/{achievementId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // -------------------------------------------------------------
+    // Children's Learning Collections ("تعلم الأطفال")
+    // World readable when published/active, writable exclusively by Admin
+    // Question answers subcollection strictly protected from client reads
+    // -------------------------------------------------------------
+
+    match /children_learning_categories/{categoryId} {
+      allow read: if resource.data.isActive == true || isAdmin();
+      allow create, update: if isAdmin()
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0;
+      allow delete: if isAdmin();
+    }
+
+    match /children_learning_lessons/{lessonId} {
+      allow read: if resource.data.isPublished == true || isAdmin();
+      allow create, update: if isAdmin()
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0;
+      allow delete: if isAdmin();
+    }
+
+    match /children_learning_quizzes/{quizId} {
+      allow read: if true;
+      allow create, update: if isAdmin()
+        && request.resource.data.title is string
+        && request.resource.data.title.size() > 0;
+      allow delete: if isAdmin();
+
+      // Quiz Questions (Publicly readable without answer key)
+      match /questions/{questionId} {
+        allow read: if true;
+        allow create, update, delete: if isAdmin();
+      }
+
+      // Quiz Answer Keys (SECURE: Client reads strictly FORBIDDEN)
+      // Only Admins or backend Admin SDK can access correct choices
+      match /answers/{questionId} {
+        allow read, write: if isAdmin();
+      }
+    }
+
+    // -------------------------------------------------------------
+    // Append-Only Tamper-Proof Audit Trail
+    // -------------------------------------------------------------
+    match /audit_logs/{logId} {
+      allow read: if isAdmin();
+
+      // Admin must create log with verified identity, authoritative timestamp,
+      // restricted action set, restricted targetCollection, and required schema fields.
+      allow create: if isAdmin()
+        && request.resource.data.actorUid == request.auth.uid
+        && request.resource.data.timestamp == request.time
+        && (
+            !('email' in request.auth.token)
+            || request.auth.token.email == null
+            || request.auth.token.email == ''
+            || request.resource.data.actorEmail == request.auth.token.email
+           )
+        && request.resource.data.action in [
+            'CREATE',
+            'UPDATE',
+            'DELETE',
+            'PUBLISH',
+            'UNPUBLISH',
+            'LOOKUP_USER',
+            'lookup_user',
+            'GRANT_ADMIN',
+            'REVOKE_ADMIN'
+          ]
+        && request.resource.data.targetCollection in [
+            'stories',
+            'categories',
+            'quotes',
+            'wisdom',
+            'timeline',
+            'references',
+            'achievements',
+            'users',
+            'children_learning_categories',
+            'children_learning_lessons',
+            'children_learning_quizzes'
+          ]
+        && request.resource.data.keys().hasAll([
+            'actorUid',
+            'actorEmail',
+            'action',
+            'targetCollection',
+            'entityId',
+            'timestamp'
+          ]);
+
+      // Strictly immutable; no one (even admin) can alter or erase audit records
+      allow update, delete: if false;
+    }
+
+    // -------------------------------------------------------------
+    // User-Owned Data (Isolated Ownership Boundaries)
+    // -------------------------------------------------------------
+
+    match /users/{userId} {
+      allow read: if isOwner(userId) || isAdmin();
+      allow write: if isOwner(userId) || isAdmin();
+
+      // Subcollection: Reading Progress per Story
+      // Validates scroll bounds and boolean completion
+      match /progress/{storyId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+          && request.resource.data.scrollPercent is number
+          && request.resource.data.scrollPercent >= 0.0
+          && request.resource.data.scrollPercent <= 1.0
+          && request.resource.data.isCompleted is bool;
+        allow delete: if isOwner(userId);
+      }
+
+      // Subcollection: Bookmarked Companions
+      match /bookmarks/{storyId} {
+        allow read, write: if isOwner(userId);
+      }
+
+      // Subcollection: Children's Learning Progress per Lesson
+      // Enforces type validation, non-negative scores, and attempts tracking
+      match /learning_progress/{lessonId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+          && request.resource.data.isVideoCompleted is bool
+          && request.resource.data.quizCompleted is bool
+          && (!('bestScore' in request.resource.data) || request.resource.data.bestScore == null || (request.resource.data.bestScore is int && request.resource.data.bestScore >= 0 && request.resource.data.bestScore <= 100))
+          && (!('latestScore' in request.resource.data) || request.resource.data.latestScore == null || (request.resource.data.latestScore is int && request.resource.data.latestScore >= 0 && request.resource.data.latestScore <= 100))
+          && request.resource.data.attemptsCount is int
+          && request.resource.data.attemptsCount >= 0
+          && (!('passedAttemptsCount' in request.resource.data) || (request.resource.data.passedAttemptsCount is int && request.resource.data.passedAttemptsCount >= 0))
+          && (!('highScoreAttemptsCount' in request.resource.data) || (request.resource.data.highScoreAttemptsCount is int && request.resource.data.highScoreAttemptsCount >= 0));
+        allow delete: if isOwner(userId);
+      }
+
+      // Subcollection: Unlocked Achievements
+      // Hardened against arbitrary IDs, falsified unlocks, and non-monotonic deletions
+      match /achievements/{achievementId} {
+        allow read: if isOwner(userId);
+        allow create, update: if isOwner(userId)
+          && achievementId in [
+              'first_story',
+              'stories_5',
+              'stories_10',
+              'stories_25',
+              'stories_50',
+              'all_stories',
+              'kholafa_complete',
+              'category_explorer',
+              'sahabiyat_reader',
+              'ansar_reader',
+              'muhajir_reader',
+              'qadah_reader',
+              'ulama_reader',
+              'first_bookmark',
+              'learning_lesson_first',
+              'learning_lessons_3',
+              'learning_lessons_5',
+              'learning_lessons_10',
+              'learning_quizzes_passed_5',
+              'learning_quiz_perfect_score',
+              'learning_quiz_high_scores_5'
+            ]
+          && request.resource.data.achievementId == achievementId
+          && request.resource.data.isUnlocked == true;
+        allow delete: if false;
+      }
+    }
+
+    // Default Closed
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

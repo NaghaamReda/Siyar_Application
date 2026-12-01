@@ -1,0 +1,50 @@
+[
+  {
+    "id": "kholafa",
+    "nameAr": "الخلفاء الراشدون",
+    "descriptionAr": "أئمة الهدى وخلفاء رسول الله ﷺ الراشدون",
+    "sortOrder": 1,
+    "storyCount": 4,
+    "isActive": true
+  },
+  {
+    "id": "muhajir",
+    "nameAr": "المهاجرون الأولون",
+    "descriptionAr": "السابقون الأولون الذين هاجروا في سبيل الله",
+    "sortOrder": 2,
+    "storyCount": 61,
+    "isActive": true
+  },
+  {
+    "id": "ansar",
+    "nameAr": "الأنصار",
+    "descriptionAr": "أهل يثرب الذين آووا ونصروا رسول الله ﷺ",
+    "sortOrder": 3,
+    "storyCount": 42,
+    "isActive": true
+  },
+  {
+    "id": "qadah",
+    "nameAr": "القادة والفرسان",
+    "descriptionAr": "فرسان الإسلام وقادة الفتوح والجهاد",
+    "sortOrder": 4,
+    "storyCount": 43,
+    "isActive": true
+  },
+  {
+    "id": "ulama",
+    "nameAr": "العلماء والحفاظ",
+    "descriptionAr": "فقهاء الصحابة وحفاظ القرآن ورواة الحديث",
+    "sortOrder": 5,
+    "storyCount": 40,
+    "isActive": true
+  },
+  {
+    "id": "nisaa",
+    "nameAr": "النساء",
+    "descriptionAr": "أمهات المؤمنين والصحابيات الفاضلات",
+    "sortOrder": 6,
+    "storyCount": 27,
+    "isActive": true
+  }
+]
